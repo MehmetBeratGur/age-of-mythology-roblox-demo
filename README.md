@@ -2,6 +2,11 @@
 
 Roblox Studio için tek oyunculu bir piramit inşa demosu. Taş Ocağı ile Şantiye arasında beş blok taşı, piramidin katlarını tamamla ve Özgür Gezgin rütbesine ulaş.
 
+## Geliştiriciler
+
+- [@MehmetBeratGur](https://github.com/MehmetBeratGur)
+- [@kayafarukm](https://github.com/kayafarukm)
+
 ## Çalıştırma
 
 1. Roblox Studio’da yeni bir **Baseplate** aç.
